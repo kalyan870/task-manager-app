@@ -6,6 +6,12 @@
 
 <p align="center">React | Vite | Express | Socket.IO | Clerk | Neon</p>
 
+## Static concept preview capture
+
+The hosted concept preview uses illustrative sample data and does not connect to this repository's React/Express backend. The backend requires its documented API and database configuration.
+
+![Task Manager static concept preview showing an illustrative sample workflow](docs/screenshots/task-manager-concept-sample.webp)
+
 ## Project overview
 
 The top-level `client/` and `server/` folders form the task-manager application. Clerk provides sign-in; the Express API verifies Clerk session tokens and scopes every task query to the verified user. Neon stores tasks in PostgreSQL. Socket.IO authenticates the same session and emits only to that user's room. This app has no file-upload workflow, so it does not add object storage. Other project-named folders in this repository are separate snapshots, not one combined application.
