@@ -6,6 +6,12 @@
 
 <p align="center">React | Vite | Express | Socket.IO | Clerk | Neon</p>
 
+## Live preview
+
+![Live screenshot of Task Manager App](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan870.github.io/task-manager-app/)
+
 ## Static concept preview capture
 
 The hosted concept preview uses illustrative sample data and does not connect to this repository's React/Express backend. The backend requires its documented API and database configuration.
