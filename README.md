@@ -8,7 +8,7 @@
 <!-- live-demo:end -->
 
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Ftask-manager-app-181717?style=flat-square&logo=github)](https://github.com/kalyan870/task-manager-app) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/task-manager-app) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan870.github.io/task-manager-app/)
+[![GitHub repository](https://img.shields.io/static/v1?label=GitHub&message=kalyan870%2Ftask-manager-app&color=181717&style=flat-square&logo=github)](https://github.com/kalyan870/task-manager-app) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/task-manager-app) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan870.github.io/task-manager-app/)
 
 <p align="center"><strong>A React and Express task-management application, kept alongside separate project snapshots and experiments.</strong></p>
 
